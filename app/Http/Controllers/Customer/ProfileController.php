@@ -1,0 +1,15 @@
+<?php
+
+namespace App\Http\Controllers\customer;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+
+class ProfileController extends Controller
+{
+    //
+    public function editProfile(){
+
+        return view('customer.customerProfile.edit');
+    }
+}
